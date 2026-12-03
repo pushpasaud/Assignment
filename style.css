@@ -114,5 +114,7 @@ footer h2 {
   margin-bottom: 15px;
   letter-spacing: normal;
 }
-footer p {
+.pht {
+  display: flex;
+  align-items: center;
 }

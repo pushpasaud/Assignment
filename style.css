@@ -40,6 +40,8 @@ nav a {
 
 nav a:hover {
   color: #ad8366;
+  cursor: pointer;
+  text-decoration: underline;
 }
 
 nav li .button {
@@ -49,10 +51,11 @@ nav li .button {
   background-color: rgb(209, 218, 226);
   cursor: pointer;
   padding: 12px 20px;
+  text-decoration: none;
 }
 
-nav li .button:hover{
-background-color: rgb(83, 212, 235); 
+nav li .button:hover {
+  background-color: rgb(83, 212, 235);
 }
 
 .hero {
@@ -159,7 +162,7 @@ background-color: rgb(83, 212, 235);
   text-decoration: none;
 }
 
-.stand .stand-image img{
+.stand .stand-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -288,43 +291,4 @@ footer a {
 .social {
   font-size: 20px;
   word-spacing: 15px;
-}
-
-/* Mobile responsive design */
-@media (max-width: 600px) {
-  nav {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  nav ul {
-    gap: 15px;
-  }
-
-  .hero h1 {
-    font-size: 28px;
-  }
-
-  .transform-text,
-  .transform-image,
-  .service {
-    width: 100%;
-  }
-
-  .transform-text {
-    padding: 60px 10%;
-  }
-
-  .gallery img {
-    width: 50%;
-    height: 180px;
-  }
-
-  .testimonials {
-    padding: 60px 8%;
-  }
-
-  .clients {
-    flex-direction: column;
-  }
 }

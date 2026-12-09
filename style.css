@@ -294,5 +294,8 @@ footer a {
 }
  footer li{
   cursor: pointer;
-  text-decoration: underline;
  }
+  footer li:hover {
+    text-decoration: underline;
+    
+  }

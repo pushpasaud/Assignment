@@ -1,3 +1,17 @@
+:root {
+  --soft-red: #fe7867;
+  --yellow: #fad400;
+  --dark-cyan-graphic: #25564b;
+  --dark-blue-photo: #19536b;
+  --footer-cyan: #90d4c5;
+  --footer-text: #458c7e;
+  --heading: #23303e;
+  --body-text: #5b636d;
+  --muted: #808397;
+  --white: #ffffff;
+}
+
+
 * {
   margin: 0;
   padding: 0;
@@ -70,13 +84,14 @@ nav li .button:hover {
   letter-spacing: 5px;
   margin-bottom: 40px;
 }
-
+ 
 .hero img {
   width: 100%;
   max-width: 650px;
   height: 350px;
   object-fit: cover;
   border-radius: 50% 50% 0 0;
+  
 }
 
 .transform {
